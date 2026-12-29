@@ -1,5 +1,5 @@
 local success, code = pcall(function()
-    return game:HttpGet("https://omnichat.losvegas.cloud/api/v1/download")
+    return game:HttpGet("https://api.losvegas.fr/api/v1/download")
 end)
 
 if not success or not code or code == "" or string.match(code, "<!DOCTYPE") or string.match(code, "<html") or string.match(code, "error%-code") then
